@@ -14,6 +14,6 @@ repo: https://github.com/ragePolpette/mcp-dashboard
 
 Ogni servizio MCP si avvia, si ferma e si riavvia dall'interfaccia, con pid, porta, stato di salute ed eventi recenti. I log dei diversi servizi confluiscono, normalizzati, in un unico flusso filtrabile.
 
-I segreti stanno in un vault locale cifrato e i servizi li richiamano come `vault://…`. Il vault si blocca da solo dopo un periodo di inattività configurabile. La dashboard tiene anche i registri dei target SQL per llm-sql-db-mcp e dei repository Bitbucket per llm-bitbucket-mcp, e ha viste di amministrazione per llm-memory: audit, progetti, candidati della memoria fast ed esecuzioni di distillazione.
+I segreti stanno in un vault locale cifrato e i servizi li richiamano come `vault://…`. Il vault si blocca da solo dopo un periodo di inattività configurabile. La dashboard tiene anche il registro dei target SQL per llm-sql-db-mcp, e ha viste di amministrazione per llm-memory: audit, progetti, candidati della memoria fast ed esecuzioni di distillazione.
 
 Per impostazione predefinita ascolta solo su loopback e accetta nell'header `Host` solo nomi di loopback. Ogni richiesta che modifica lo stato deve portare un header anti-CSRF e un token di sessione rigenerato a ogni avvio.

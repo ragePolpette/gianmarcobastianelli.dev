@@ -14,7 +14,7 @@ description: Enterprise .NET results on multi-tenant management and accounting s
 - **Billing integrations** built for specific customers and running on top of the platform.
 - **[Exodia](../projects/exodia/)**, an agent that turns tickets on this codebase into reviewable pull requests: tested and used in production.
 
-I also run the local MCP stack my agents work through: [SQL access behind policies](../projects/llm-sql-db-mcp/), [Bitbucket](../projects/llm-bitbucket-mcp/), [memory](../projects/llm-memory/).
+I also run the local MCP stack my agents work through: [SQL access behind policies](../projects/llm-sql-db-mcp/) and [memory](../projects/llm-memory/).
 
 ## How
 

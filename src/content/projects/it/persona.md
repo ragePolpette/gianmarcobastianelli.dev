@@ -3,7 +3,7 @@ name: 'Persona'
 node: lowerMid
 role: primary
 kind: tooling
-tagline: "Anonimizza i documenti prima che arrivino a un'AI, e ripristina la risposta da un vault locale cifrato."
+tagline: "Anonimizza i documenti prima di darli a un'AI. La mappa per ripristinarli resta sulla tua macchina, in un vault cifrato."
 summary: "documenti anonimi prima dell'AI"
 problem: "Chiedere a un'AI di lavorare su un contratto o sul foglio clienti significa mandarle nomi, codici fiscali e IBAN che non dovrebbero uscire dalla macchina."
 outcome: 'Sul suo corpus di test sintetico, 16 documenti con 152 valori sensibili, ne individua 146 senza glossario e tutti i 152 con il glossario. Tratto questi numeri come un ratchet contro le regressioni, non come una garanzia.'

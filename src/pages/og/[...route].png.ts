@@ -3,6 +3,7 @@ import { locales, t } from '../../i18n';
 import { site } from '../../data/site';
 import { getPages } from '../../lib/pages';
 import { getProjects } from '../../lib/projects';
+import { services } from '../../data/services';
 import { renderOg, type OgCard } from '../../lib/og';
 
 // One image per page and per locale: /og/<locale>/home.png, /og/<locale>/<section>.png,
@@ -14,6 +15,16 @@ export const getStaticPaths = (async () => {
     routes.push({
       params: { route: `${locale}/home` },
       props: { card: { eyebrow: ui.hero.role, title: site.name, subtitle: ui.hero.tagline } },
+    });
+    routes.push({
+      params: { route: `${locale}/services` },
+      props: {
+        card: {
+          eyebrow: `${services[locale].eyebrow} · ${site.name}`,
+          title: services[locale].title,
+          subtitle: services[locale].lead,
+        },
+      },
     });
     for (const page of await getPages(locale)) {
       const d = page.entry.data;
