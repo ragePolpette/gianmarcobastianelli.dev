@@ -53,19 +53,19 @@ positions in `src/data/tree.ts`). Each node holds one of:
 
 Current layout:
 
-| Node         | Content                                    |
-| ------------ | ------------------------------------------ |
-| `top`        | About (page)                               |
-| `upperLeft`  | dormant                                    |
-| `upperRight` | memval-lab                                 |
-| `upperMid`   | Contact (page)                             |
-| `midLeft`    | llm-sql-db-mcp                             |
-| `midRight`   | llm-memory, satellite llm_context          |
-| `middle`     | Work (page)                                |
-| `lowerLeft`  | mcp-dashboard                              |
-| `lowerRight` | dormant                                    |
-| `lowerMid`   | Persona                                    |
-| `base`       | Exodia                                     |
+| Node         | Content                           |
+| ------------ | --------------------------------- |
+| `top`        | About (page)                      |
+| `upperLeft`  | dormant                           |
+| `upperRight` | memval-lab                        |
+| `upperMid`   | Contact (page)                    |
+| `midLeft`    | llm-sql-db-mcp                    |
+| `midRight`   | llm-memory, satellite llm_context |
+| `middle`     | Work (page)                       |
+| `lowerLeft`  | mcp-dashboard                     |
+| `lowerRight` | dormant                           |
+| `lowerMid`   | Persona                           |
+| `base`       | Exodia                            |
 
 The frontmatter schema lives in `src/content.config.ts`, including length limits
 (`summary` up to 40 characters for projects and 44 for pages, page `description` up

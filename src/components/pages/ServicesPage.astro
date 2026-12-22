@@ -28,7 +28,9 @@ const content = services[locale];
     </header>
 
     <div class="prose">
-      {content.intro.map((paragraph) => <p>{paragraph}</p>)}
+      {content.intro.map((paragraph) => (
+        <p>{paragraph}</p>
+      ))}
     </div>
 
     <ul class="packages">
@@ -40,7 +42,9 @@ const content = services[locale];
           </div>
           <p class="detail">{pkg.detail}</p>
           <ul class="points">
-            {pkg.points.map((point) => <li>{point}</li>)}
+            {pkg.points.map((point) => (
+              <li>{point}</li>
+            ))}
           </ul>
         </li>
       ))}
@@ -48,7 +52,9 @@ const content = services[locale];
 
     <h2 class="how-title">{content.howTitle}</h2>
     <ul class="how">
-      {content.how.map((item) => <li>{item}</li>)}
+      {content.how.map((item) => (
+        <li>{item}</li>
+      ))}
     </ul>
 
     <p class="cta">
