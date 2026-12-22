@@ -4,7 +4,7 @@ node: top
 eyebrow: Profilo
 summary: chi sono · percorso
 lead: Sono Gianmarco, sviluppatore backend a Bologna. Più di sette anni di .NET enterprise, oggi anche AI integration.
-description: "Sviluppatore backend .NET a Bologna: software gestionale multi-azienda, integrazioni fiscali italiane e AI local-first per dati sensibili."
+description: 'Sviluppatore backend .NET a Bologna: software gestionale multi-azienda, integrazioni fiscali italiane e AI local-first per dati sensibili.'
 ---
 
 Sono Gianmarco, sviluppatore backend a Bologna. Da più di sette anni lavoro su software gestionale e contabile multi-azienda in .NET, per il mercato italiano: fatturazione elettronica SDI, conservazione a norma, integrazioni fiscali. È il lavoro che mi ha insegnato cosa significa "in produzione" quando i clienti sono tanti e i dati sono veri. [Cosa ha prodotto quel lavoro](../work/).

@@ -52,8 +52,7 @@ const content = services[locale];
     </ul>
 
     <p class="cta">
-      {content.cta}{' '}
-      <a href={localizePath('/contact/', locale)}>{content.ctaLink} →</a>
+      {content.cta} <a href={localizePath('/contact/', locale)}>{content.ctaLink} →</a>
     </p>
     <p class="note mono">{content.note}</p>
   </article>

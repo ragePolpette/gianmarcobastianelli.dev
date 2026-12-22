@@ -67,7 +67,9 @@ const jsonLdText = jsonLd && JSON.stringify(jsonLd).replace(/</g, '\\u003c');
       <link
         rel="alternate"
         hreflang="x-default"
-        href={new URL(localizePath(alternatePaths?.[defaultLocale] ?? path, defaultLocale), origin).href}
+        href={
+          new URL(localizePath(alternatePaths?.[defaultLocale] ?? path, defaultLocale), origin).href
+        }
       />
     )}
     {robotsNoindex && <meta name="robots" content="noindex" />}
