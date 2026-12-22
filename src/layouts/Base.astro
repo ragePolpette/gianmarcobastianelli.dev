@@ -13,7 +13,7 @@ interface Props {
   /** Locale-neutral path of this page, e.g. "/projects/exodia/". */
   path: string;
   /** Per-locale paths when the slug differs by language (e.g. services/servizi). */
-  alternatePaths?: Record<Locale, string>;
+  alternatePaths?: Record<Locale, string> | undefined;
   title?: string;
   description?: string;
   /** Root-relative path (without base) of the Open Graph image (1200×630 PNG). */
@@ -24,7 +24,16 @@ interface Props {
   jsonLd?: Record<string, unknown> | undefined;
 }
 
-const { locale, path, alternatePaths, title, description, ogImage, noindex = false, jsonLd } = Astro.props;
+const {
+  locale,
+  path,
+  alternatePaths,
+  title,
+  description,
+  ogImage,
+  noindex = false,
+  jsonLd,
+} = Astro.props;
 const ui = t(locale);
 const pageTitle = title ? `${title} · ${site.name}` : ui.meta.title;
 const pageDescription = description ?? ui.meta.description;

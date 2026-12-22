@@ -24,11 +24,7 @@
   "hero": {
     "role": "Sviluppatore backend .NET · AI integration",
     "tagline": "Costruisco software gestionale da più di sette anni. Oggi integro l'AI dove i dati non possono uscire di casa.",
-    "glance": [
-      "Bologna",
-      ".NET enterprise",
-      "AI local-first"
-    ]
+    "glance": ["Bologna", ".NET enterprise", "AI local-first"]
   },
   "home": {
     "featuredTitle": "In evidenza",

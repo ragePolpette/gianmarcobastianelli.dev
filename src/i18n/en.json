@@ -24,11 +24,7 @@
   "hero": {
     "role": "Backend .NET developer · AI integration",
     "tagline": "I've been building management software for over seven years. Today I integrate AI where data cannot leave the building.",
-    "glance": [
-      "Bologna, Italy",
-      "Enterprise .NET",
-      "Local-first AI"
-    ]
+    "glance": ["Bologna, Italy", "Enterprise .NET", "Local-first AI"]
   },
   "home": {
     "featuredTitle": "Featured",

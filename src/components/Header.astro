@@ -7,7 +7,7 @@ import { servicesPath } from '../data/services';
 interface Props {
   locale: Locale;
   path: string;
-  alternatePaths?: Record<Locale, string>;
+  alternatePaths?: Record<Locale, string> | undefined;
 }
 
 const { locale, path, alternatePaths } = Astro.props;
