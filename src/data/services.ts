@@ -36,9 +36,9 @@ export const services: Record<Locale, ServicesContent> = {
   it: {
     title: 'Servizi',
     eyebrow: 'Consulenza',
-    lead: "AI integration per chi tratta dati sensibili, a prezzo fisso.",
+    lead: 'AI integration per chi tratta dati sensibili, a prezzo fisso.',
     description:
-      'Consulenza AI local-first: audit 690 €, prototipo da 2.900 €, integrazione in produzione da 4.900 €, consulenza 50 €/ora. I dati restano dove sono, l\'AI lavora sopra.',
+      "Consulenza AI local-first: audit 690 €, prototipo da 2.900 €, integrazione in produzione da 4.900 €, consulenza 50 €/ora. I dati restano dove sono, l'AI lavora sopra.",
     intro: [
       "Lavoro con aziende e studi che vorrebbero usare l'AI su documenti e dati interni, ma non possono mandarli a un servizio esterno. Contratti, dati clienti, documenti fiscali: il problema non è l'AI, è dove finiscono i dati.",
       "Io costruisco l'integrazione al contrario: i dati restano dove sono, l'AI lavora sopra. Modelli locali quando serve, anonimizzazione quando non basta.",
@@ -48,7 +48,7 @@ export const services: Record<Locale, ServicesContent> = {
       {
         name: 'Audit AI',
         price: '690 €',
-        detail: 'Una settimana. Per capire se e dove l\'AI ti fa risparmiare tempo davvero.',
+        detail: "Una settimana. Per capire se e dove l'AI ti fa risparmiare tempo davvero.",
         points: [
           'Analisi di 2-3 processi candidati: documenti, ticket, ricerca interna, report',
           'Valutazione privacy e fattibilità tecnica per ciascuno',
@@ -59,7 +59,7 @@ export const services: Record<Locale, ServicesContent> = {
       {
         name: 'Prototipo local-first',
         price: 'da 2.900 €',
-        detail: '2-4 settimane. Un caso d\'uso vero, funzionante sui tuoi dati, senza esporli.',
+        detail: "2-4 settimane. Un caso d'uso vero, funzionante sui tuoi dati, senza esporli.",
         points: [
           'Ricerca semantica su documenti interni, assistente su ticket e knowledge base, anonimizzazione automatica, estrazione dati da PDF e fatture',
           'Modelli locali (Ollama) o provider a tua scelta, con anonimizzazione dove serve',
