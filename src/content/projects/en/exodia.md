@@ -19,9 +19,9 @@ components:
     role: 'Jira intake'
     external: true
   - card: 'Left arm'
-    label: 'Bitbucket MCP'
-    role: 'pull requests + pipelines'
-    project: llm-bitbucket-mcp
+    label: 'Atlassian plugin'
+    role: 'Bitbucket pull requests + pipelines'
+    external: true
   - card: 'Right leg'
     label: 'llm_context'
     role: 'semantic retrieval'
@@ -38,4 +38,6 @@ Every run starts from a clean worktree: Exodia fetches the base branch, stops if
 
 When confidence is too low, Exodia leaves a question on the ticket and parks the run; a later run picks up the answer and carries on. Answers and approvals count only when they come from the configured list of authorized responders. Everyone else is ignored.
 
-It is assembled from five parts, named after the five cards of Exodia the Forbidden One: the harness is the head, four MCP servers are the limbs.
+It is assembled from five parts, named after the five cards of Exodia the Forbidden One: the harness is the head, the limbs are MCP servers and external integrations. The Bitbucket arm is the Atlassian plugin today: the MCP server I had written for that stopped making sense once the plugin gained Bitbucket access, so I removed it.
+
+Current state: I'm reworking it from a proof of concept into a presentable showcase. Benchmarks (tickets processed, reviewable pull requests, questions, failures, time and cost) come with the rework: until I've measured them, I won't claim them here.

@@ -12,6 +12,8 @@ interface Props {
   locale: Locale;
   /** Locale-neutral path of this page, e.g. "/projects/exodia/". */
   path: string;
+  /** Per-locale paths when the slug differs by language (e.g. services/servizi). */
+  alternatePaths?: Record<Locale, string>;
   title?: string;
   description?: string;
   /** Root-relative path (without base) of the Open Graph image (1200×630 PNG). */
@@ -22,7 +24,7 @@ interface Props {
   jsonLd?: Record<string, unknown> | undefined;
 }
 
-const { locale, path, title, description, ogImage, noindex = false, jsonLd } = Astro.props;
+const { locale, path, alternatePaths, title, description, ogImage, noindex = false, jsonLd } = Astro.props;
 const ui = t(locale);
 const pageTitle = title ? `${title} · ${site.name}` : ui.meta.title;
 const pageDescription = description ?? ui.meta.description;
@@ -46,13 +48,17 @@ const jsonLdText = jsonLd && JSON.stringify(jsonLd).replace(/</g, '\\u003c');
     {!noindex && <link rel="canonical" href={canonical} />}
     {!noindex &&
       locales.map((l) => (
-        <link rel="alternate" hreflang={l} href={new URL(localizePath(path, l), origin).href} />
+        <link
+          rel="alternate"
+          hreflang={l}
+          href={new URL(localizePath(alternatePaths?.[l] ?? path, l), origin).href}
+        />
       ))}
     {!noindex && (
       <link
         rel="alternate"
         hreflang="x-default"
-        href={new URL(localizePath(path, defaultLocale), origin).href}
+        href={new URL(localizePath(alternatePaths?.[defaultLocale] ?? path, defaultLocale), origin).href}
       />
     )}
     {robotsNoindex && <meta name="robots" content="noindex" />}
@@ -81,7 +87,7 @@ const jsonLdText = jsonLd && JSON.stringify(jsonLd).replace(/</g, '\\u003c');
     <a class="skip-link" href="#main">
       {ui.a11y.skip}
     </a>
-    <Header locale={locale} path={path} />
+    <Header locale={locale} path={path} alternatePaths={alternatePaths} />
     <main id="main" tabindex="-1">
       <slot />
     </main>

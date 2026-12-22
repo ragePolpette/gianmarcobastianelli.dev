@@ -42,7 +42,9 @@ There are no runtime environment variables. Deployment settings (Cloudflare Page
 
 ## Content
 
-The home page shows a tree of eleven nodes (`src/data/nodes.ts`, positions in
+The home page leads with four featured projects (Exodia, Persona, llm-sql-db-mcp,
+memval-lab) and a consulting block with public prices (`src/data/services.ts`,
+page at `/services/` and `/it/servizi/`), then shows a tree of eleven nodes (`src/data/nodes.ts`, positions in
 `src/data/tree.ts`). Each node holds one of:
 
 - a **primary project**, optionally with **satellites** drawn around it;
@@ -60,7 +62,7 @@ Current layout:
 | `midLeft`    | llm-sql-db-mcp                             |
 | `midRight`   | llm-memory, satellite llm_context          |
 | `middle`     | Work (page)                                |
-| `lowerLeft`  | mcp-dashboard, satellite llm-bitbucket-mcp |
+| `lowerLeft`  | mcp-dashboard                              |
 | `lowerRight` | dormant                                    |
 | `lowerMid`   | Persona                                    |
 | `base`       | Exodia                                     |

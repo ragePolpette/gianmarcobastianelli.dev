@@ -1,8 +1,8 @@
 {
   "meta": {
-    "title": "Gianmarco Bastianelli · Backend developer .NET e AI engineer",
-    "description": "Backend developer .NET con più di 7 anni su software enterprise multi-tenant, oggi concentrato sull'AI engineering: agenti autonomi, server MCP, memoria per LLM e ricerca di interpretability.",
-    "jobTitle": "Backend developer .NET e AI engineer"
+    "title": "Gianmarco Bastianelli · Sviluppatore backend .NET e AI integration",
+    "description": "Sviluppatore backend .NET a Bologna, più di sette anni su software gestionale multi-azienda. Consulenza AI local-first per chi tratta dati sensibili: audit, prototipi e integrazioni a prezzo fisso.",
+    "jobTitle": "Sviluppatore backend .NET e consulente AI integration"
   },
   "a11y": {
     "skip": "Vai al contenuto",
@@ -11,23 +11,34 @@
   },
   "nav": {
     "projects": "Progetti",
-    "contact": "Contatti",
-    "tree": "L'albero",
+    "services": "Servizi",
     "work": "Lavoro",
-    "about": "Chi sono"
+    "about": "Chi sono",
+    "contact": "Contatti",
+    "tree": "L'albero"
   },
   "lang": {
     "en": "English",
     "it": "Italiano"
   },
   "hero": {
-    "role": "Backend developer .NET · AI engineer",
-    "tagline": ".NET enterprise per mestiere. Agenti e server MCP per LLM, costruiti per essere ispezionati.",
-    "glance": ["7+ anni in .NET", "Bologna"]
+    "role": "Sviluppatore backend .NET · AI integration",
+    "tagline": "Costruisco software gestionale da più di sette anni. Oggi integro l'AI dove i dati non possono uscire di casa.",
+    "glance": [
+      "Bologna",
+      ".NET enterprise",
+      "AI local-first"
+    ]
   },
   "home": {
-    "projectsTitle": "Progetti",
-    "projectsIntro": "Agenti, server MCP e ricerca sull'AI, disposti su un albero. Ogni nodo acceso è un progetto o una pagina."
+    "featuredTitle": "In evidenza",
+    "featuredIntro": "Quattro progetti che dicono come lavoro. Gli altri sono su GitHub.",
+    "servicesTitle": "Consulenza",
+    "servicesIntro": "AI integration per aziende e studi che trattano dati sensibili: audit, prototipi local-first e integrazioni in produzione, a prezzo fisso.",
+    "servicesCta": "Vedi i servizi e i prezzi",
+    "contactCta": "Scrivimi cosa ti blocca",
+    "treeTitle": "L'albero dei progetti",
+    "treeIntro": "Agenti, server MCP e ricerca sull'AI, disposti su un albero. Ogni nodo acceso è un progetto o una pagina."
   },
   "project": {
     "status": {

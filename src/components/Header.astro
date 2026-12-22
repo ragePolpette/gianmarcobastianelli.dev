@@ -2,17 +2,24 @@
 import LangSwitch from './LangSwitch.astro';
 import { localizePath, t, type Locale } from '../i18n';
 import { site } from '../data/site';
+import { servicesPath } from '../data/services';
 
 interface Props {
   locale: Locale;
   path: string;
+  alternatePaths?: Record<Locale, string>;
 }
 
-const { locale, path } = Astro.props;
+const { locale, path, alternatePaths } = Astro.props;
 const ui = t(locale);
 const home = localizePath('/', locale);
 const links = [
   { href: `${home}#projects`, label: ui.nav.projects, match: null },
+  {
+    href: localizePath(servicesPath[locale], locale),
+    label: ui.nav.services,
+    match: servicesPath[locale],
+  },
   { href: localizePath('/work/', locale), label: ui.nav.work, match: '/work/' },
   { href: localizePath('/about/', locale), label: ui.nav.about, match: '/about/' },
   { href: localizePath('/contact/', locale), label: ui.nav.contact, match: '/contact/' },
@@ -35,7 +42,7 @@ const links = [
         ))}
       </ul>
     </nav>
-    <LangSwitch locale={locale} path={path} />
+    <LangSwitch locale={locale} path={path} alternatePaths={alternatePaths} />
   </div>
 </header>
 
