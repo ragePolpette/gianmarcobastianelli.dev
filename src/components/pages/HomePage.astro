@@ -1,8 +1,10 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Tree from '../tree/Tree.astro';
-import { t, type Locale } from '../../i18n';
+import { localizePath, t, type Locale } from '../../i18n';
 import { personJsonLd, site } from '../../data/site';
+import { services, servicesPath } from '../../data/services';
+import { getProjects } from '../../lib/projects';
 
 interface Props {
   locale: Locale;
@@ -15,6 +17,16 @@ const jsonLd = {
   ...personJsonLd(ui.meta.jobTitle),
   address: { '@type': 'PostalAddress', addressLocality: 'Bologna', addressCountry: 'IT' },
 };
+
+// Featured first: the hook (Exodia), the privacy proof (Persona), then the
+// governed SQL access and the research piece. The tree below stays as the map.
+const featuredSlugs = ['exodia', 'persona', 'llm-sql-db-mcp', 'memval-lab'];
+const projects = await getProjects(locale);
+const featured = featuredSlugs.flatMap((slug) => {
+  const project = projects.find((p) => p.slug === slug);
+  return project ? [project] : [];
+});
+const packages = services[locale].packages;
 ---
 
 <Base locale={locale} path="/" jsonLd={jsonLd}>
@@ -37,11 +49,49 @@ const jsonLd = {
         </a>
       </li>
     </ul>
+    <p class="hero-cta">
+      <a href={localizePath(servicesPath[locale], locale)}>{ui.home.servicesCta} →</a>
+    </p>
   </section>
 
-  <section class="projects container" id="projects" aria-labelledby="projects-title">
-    <h2 id="projects-title">{ui.home.projectsTitle}</h2>
-    <p class="intro">{ui.home.projectsIntro}</p>
+  <section class="featured container" id="projects" aria-labelledby="featured-title">
+    <h2 id="featured-title">{ui.home.featuredTitle}</h2>
+    <p class="intro">{ui.home.featuredIntro}</p>
+    <ul class="cards">
+      {featured.map((project) => (
+        <li class="card">
+          <p class="card-kind mono">{ui.kinds[project.entry.data.kind]}</p>
+          <h3>
+            <a href={localizePath(`/projects/${project.slug}/`, locale)}>
+              {project.entry.data.name}
+            </a>
+          </h3>
+          <p class="card-tagline">{project.entry.data.tagline}</p>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="services container" aria-labelledby="services-title">
+    <h2 id="services-title">{ui.home.servicesTitle}</h2>
+    <p class="intro">{ui.home.servicesIntro}</p>
+    <ul class="price-list mono">
+      {packages.map((pkg) => (
+        <li>
+          <span>{pkg.name}</span>
+          <span class="price">{pkg.price}</span>
+        </li>
+      ))}
+    </ul>
+    <p class="services-cta">
+      <a href={localizePath(servicesPath[locale], locale)}>{ui.home.servicesCta} →</a>
+      <a href={localizePath('/contact/', locale)}>{ui.home.contactCta} →</a>
+    </p>
+  </section>
+
+  <section class="projects container" aria-labelledby="projects-title">
+    <h2 id="projects-title">{ui.home.treeTitle}</h2>
+    <p class="intro">{ui.home.treeIntro}</p>
     <Tree locale={locale} />
   </section>
 </Base>
@@ -81,11 +131,75 @@ const jsonLd = {
   .glance a {
     color: var(--fg);
   }
+  .hero-cta {
+    margin-top: 2rem;
+    font-size: 1.125rem;
+  }
+  .featured,
+  .services,
+  .projects {
+    padding-block: clamp(2rem, 6vh, 4rem);
+  }
+  .featured h2,
+  .services h2,
   .projects h2 {
     font-size: clamp(1.75rem, 4vw, 2.5rem);
   }
   .intro {
     color: var(--fg-muted);
     margin-bottom: 2rem;
+  }
+  .cards {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr));
+    gap: 1rem;
+  }
+  .card {
+    padding: 1.25rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--bg-raised);
+  }
+  .card-kind {
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 0.5rem;
+  }
+  .card h3 {
+    font-size: 1.375rem;
+    margin-bottom: 0.5rem;
+  }
+  .card-tagline {
+    color: var(--fg-muted);
+    margin: 0;
+  }
+  .price-list {
+    list-style: none;
+    margin: 0 0 1.5rem;
+    padding: 0;
+    max-width: 36rem;
+    display: grid;
+    gap: 0.5rem;
+  }
+  .price-list li {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--line);
+  }
+  .price {
+    color: var(--gold);
+    white-space: nowrap;
+  }
+  .services-cta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 2rem;
+    font-size: 1.125rem;
   }
 </style>

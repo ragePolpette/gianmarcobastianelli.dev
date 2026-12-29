@@ -19,9 +19,9 @@ components:
     role: 'intake da Jira'
     external: true
   - card: 'Braccio sinistro'
-    label: 'Bitbucket MCP'
-    role: 'pull request + pipeline'
-    project: llm-bitbucket-mcp
+    label: 'Plugin Atlassian'
+    role: 'pull request + pipeline su Bitbucket'
+    external: true
   - card: 'Gamba destra'
     label: 'llm_context'
     role: 'retrieval semantico'
@@ -38,4 +38,6 @@ Ogni run parte da un worktree pulito: Exodia aggiorna il branch base, si ferma s
 
 Quando la confidenza è troppo bassa, Exodia lascia una domanda sul ticket e mette il run in attesa; un run successivo trova la risposta e prosegue. Risposte e approvazioni valgono solo se arrivano dall'elenco configurato di persone autorizzate. Tutti gli altri vengono ignorati.
 
-È composto da cinque parti, che prendono il nome dalle cinque carte di Exodia il Proibito: l'harness è la testa, quattro server MCP sono gli arti.
+È composto da cinque parti, che prendono il nome dalle cinque carte di Exodia il Proibito: l'harness è la testa, gli arti sono server MCP e integrazioni esterne. Il braccio Bitbucket oggi è il plugin Atlassian: il server MCP che avevo scritto per quello ha perso senso quando il plugin ha iniziato ad accedere a Bitbucket, e l'ho tolto.
+
+Stato attuale: sto facendo un rework per trasformarlo da proof of concept a vetrina presentabile. I benchmark (ticket processati, pull request pronte, domande, fallimenti, tempi e costi) arrivano con il rework: finché non li ho misurati, qui non li dichiaro.

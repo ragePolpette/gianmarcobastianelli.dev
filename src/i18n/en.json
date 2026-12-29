@@ -1,8 +1,8 @@
 {
   "meta": {
-    "title": "Gianmarco Bastianelli · Backend .NET developer & AI engineer",
-    "description": "Backend .NET developer with 7+ years on enterprise multi-tenant software, now focused on AI engineering: autonomous agents, MCP servers, LLM memory and interpretability research.",
-    "jobTitle": "Backend .NET developer and AI engineer"
+    "title": "Gianmarco Bastianelli · Backend .NET developer & AI integration",
+    "description": "Backend .NET developer in Bologna, over seven years on multi-company management software. Local-first AI consulting for sensitive data: audits, prototypes and integrations at a fixed price.",
+    "jobTitle": "Backend .NET developer and AI integration consultant"
   },
   "a11y": {
     "skip": "Skip to content",
@@ -11,23 +11,30 @@
   },
   "nav": {
     "projects": "Projects",
-    "contact": "Contact",
-    "tree": "The tree",
+    "services": "Services",
     "work": "Work",
-    "about": "About"
+    "about": "About",
+    "contact": "Contact",
+    "tree": "The tree"
   },
   "lang": {
     "en": "English",
     "it": "Italiano"
   },
   "hero": {
-    "role": "Backend .NET developer · AI engineer",
-    "tagline": "Enterprise .NET by trade. Agents and MCP servers for LLMs, built to be inspected.",
-    "glance": ["7+ years in .NET", "Bologna, Italy"]
+    "role": "Backend .NET developer · AI integration",
+    "tagline": "I've been building management software for over seven years. Today I integrate AI where data cannot leave the building.",
+    "glance": ["Bologna, Italy", "Enterprise .NET", "Local-first AI"]
   },
   "home": {
-    "projectsTitle": "Projects",
-    "projectsIntro": "Agents, MCP servers and AI research, laid out as a tree. Every lit node is a project or a page."
+    "featuredTitle": "Featured",
+    "featuredIntro": "Four projects that say how I work. The rest are on GitHub.",
+    "servicesTitle": "Consulting",
+    "servicesIntro": "AI integration for companies and firms that handle sensitive data: audits, local-first prototypes and production integrations, at a fixed price.",
+    "servicesCta": "See services and prices",
+    "contactCta": "Tell me what's blocking you",
+    "treeTitle": "The project tree",
+    "treeIntro": "Agents, MCP servers and AI research, laid out as a tree. Every lit node is a project or a page."
   },
   "project": {
     "status": {

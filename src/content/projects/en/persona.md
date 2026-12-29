@@ -3,7 +3,7 @@ name: 'Persona'
 node: lowerMid
 role: primary
 kind: tooling
-tagline: 'Anonymizes documents before they reach an AI, and restores the answer from a local encrypted vault.'
+tagline: 'Anonymizes documents before you give them to an AI. The map to restore them stays on your machine, in an encrypted vault.'
 summary: 'documents anonymized before the AI'
 problem: 'Asking an AI to work on a contract or a client spreadsheet means sending it names, tax codes and IBANs that should not leave the machine.'
 outcome: 'On its synthetic test corpus, 16 documents with 152 sensitive values, it catches 146 without a glossary and all 152 with one. I treat those numbers as a regression ratchet, not a guarantee.'

@@ -2,16 +2,14 @@
 title: About
 node: top
 eyebrow: Profile
-summary: who I am · manifesto
-lead: I'm Gianmarco, a backend developer in Bologna. More than seven years of .NET, and today mostly AI engineering.
-description: 'Backend .NET developer in Bologna, now focused on AI engineering: agents, MCP servers, memory for LLMs, and why interpretability matters to me.'
+summary: who I am · background
+lead: I'm Gianmarco, a backend developer in Bologna. Over seven years of enterprise .NET, today AI integration too.
+description: 'Backend .NET developer in Bologna: multi-company management software, Italian fiscal integrations and local-first AI for sensitive data.'
 ---
 
-## What I work on
+I'm Gianmarco, a backend developer in Bologna. For over seven years I've worked on multi-company management and accounting software in .NET, for the Italian market: SDI e-invoicing, compliant archiving, fiscal integrations. That work taught me what "in production" means when there are many customers and the data is real. [What that work delivered](../work/).
 
-My day job is multi-tenant management and accounting software on .NET, for the Italian market. [What that work delivered](../work/).
-
-Today most of my attention goes to AI engineering: autonomous agents, MCP servers, memory systems for language models and interpretability research. The results are on the [tree](../#projects).
+In recent years I've moved much of my attention to AI engineering: agents, MCP servers, memory for models, document anonymization. Not because it's fashionable. Because it's where my day job and a new technology meet, and I want to understand how things actually work before using them. The results are on the [tree](../#projects), and I do some of that work for others too: [services and prices](../services/).
 
 ## Stack
 
@@ -26,8 +24,6 @@ Today most of my attention goes to AI engineering: autonomous agents, MCP server
 I care about interpretability first as an engineering problem. If a system makes decisions, I want to be able to look inside and see why. A model we can only evaluate from the outside is a model we trust out of habit.
 
 It is also an ethical concern. The more autonomy we give these systems, the more it matters that someone can check what they are actually doing, not just what they say they are doing. I build agents, so this is not an abstract point for me.
-
-And it is a philosophical interest. Philosophy of mind spent a long time asking what it means to represent, to remember, to know. Language models don't answer those questions, but they turn some of them into experiments. I find AI most interesting as a mirror: working out how it works is also a way of asking how we do.
 
 I don't have grand predictions. I would rather measure things.
 
